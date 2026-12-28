@@ -1,0 +1,39 @@
+/* theme: bjl-warm — 《别讲了》奶油珊瑚手绘风 */
+:root{
+  --bg:#FFF7F3;
+  --bg-soft:#FDEBE3;
+  --surface:#FFFFFF;
+  --surface-2:#FDEBE3;
+  --border:rgba(58,43,40,.10);
+  --border-strong:rgba(58,43,40,.20);
+  --text-1:#3A2B28;
+  --text-2:#7A5B52;
+  --text-3:#A98A80;
+  --accent:#D96A52;
+  --accent-2:#EE8A73;
+  --accent-3:#F2C14E;
+  --good:#6E9E6A;
+  --warn:#D99A3E;
+  --bad:#C4553E;
+  --grad:linear-gradient(135deg,#EE8A73,#D96A52);
+  --grad-soft:linear-gradient(135deg,#FFF7F3 0%,#FDEBE3 55%,#FBE3D6 100%);
+  --radius:22px;
+  --radius-sm:14px;
+  --radius-lg:30px;
+  --shadow:0 2px 0 rgba(58,43,40,.03),0 12px 30px rgba(151,91,72,.08);
+  --shadow-lg:0 24px 60px rgba(151,91,72,.16);
+  --font-sans:'Karla','PingFang SC','Hiragino Sans GB','Noto Sans SC',sans-serif;
+  --font-serif:'Playfair Display','Songti SC','Noto Serif SC',Georgia,serif;
+  --font-display:'Playfair Display','Songti SC','Noto Serif SC',Georgia,serif;
+  --letter-tight:-.02em;
+  --letter-normal:0;
+  --bg-texture:
+    radial-gradient(circle at 12% 16%,rgba(238,138,115,.10),transparent 30%),
+    radial-gradient(circle at 88% 84%,rgba(242,193,78,.10),transparent 30%),
+    radial-gradient(circle at 50% 50%,rgba(255,255,255,.30),transparent 62%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.035'/%3E%3C/svg%3E");
+}
+h1.title,.h1,h2.title,.h2{font-family:var(--font-display);font-weight:700}
+.kicker{color:var(--accent);letter-spacing:.14em;font-style:normal}
+.lede{font-weight:400}
+.card{border:1.5px solid var(--border);box-shadow:var(--shadow)}
